@@ -28,4 +28,3 @@ resources:
 - lldapgroup_admin_role.yaml
 - lldapgroup_editor_role.yaml
 - lldapgroup_viewer_role.yaml
-
